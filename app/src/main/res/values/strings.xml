@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">StrideMeter</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_map">Map</string>
+    <string name="tab_coach">Coach</string>
+    <string name="tab_trends">Trends</string>
+    <string name="tab_goals">Goals</string>
+    <string name="tab_setup">Setup</string>
+    <string name="tab_profile">Profile</string>
+    <string name="tracking_channel_name">Step Tracking</string>
+    <string name="tracking_channel_description">Shows active step counting status while background tracking is enabled</string>
+    <string name="map_screen_title">Walk Route &amp; Places</string>
+    <string name="map_search_placeholder">Find parks, walking loops, or running tracks near me</string>
+    <string name="coach_screen_title">AI Fitness Coach</string>
+    <string name="coach_input_placeholder">Ask about trails, pacing, recovery, or workout plans...</string>
+    <string name="google_maps_attribution">Google Maps</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "StrideMeter",
+  "description": "Privacy-first daily step counter, activity tracker, and interactive Android sensor setup guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
